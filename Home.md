@@ -55,7 +55,7 @@ PS : If an object is present twice in the JSON object, one time in a group and o
 
 ### Assign Icon to Group :
 
-You can assign a FontAwesome Icon to a group. Use NameGroup,FantAwesomeUnicode,color||NameGroup2,FantAwesomeUnicode2,color2. For exemple, Organisation,f1ad,#f0a30a
+You can assign a FontAwesome Icon to a group. Use NameGroup,FontAwesomeUnicode,color||NameGroup2,FontAwesomeUnicode2,color2. For exemple, Organisation,f1ad,#f0a30a
 <img src="https://raw.githubusercontent.com/nevakee716/cwNetwork/master/screen/4.png" alt="Drawing" style="width: 95%;"/>
 
 ### Arrow Direction :
