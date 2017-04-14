@@ -2,6 +2,19 @@
 | --- | --- | --- |
 | **Updated by** | Mathias PFAUWADEL | 2.0 |
 
+
+## Patch Notes
+
+* 2.0 : Adding group, icon, Impact, globalFilter, arrow
+* 1.0 : 1st version working
+
+## TBD
+
+* SearchText Box
+* More Options
+* Custom Display String Support
+
+
 ## Description 
 Allow you to display objects and their associations in a network. The layout provide the same interaction than diagram, simple click for popOUT and double click to go on the objectPage. This layout can be use on IndexPage of ObjectPage.
 
