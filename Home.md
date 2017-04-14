@@ -58,7 +58,28 @@ Use from, if you want the arrow to leave from this node.
 
 ### Selection
 
-You need to select node
+When you first go on the network Page, the network is empty, you need to choose in the different filter the nodes you want to display
+
+### Impact Options
+
+In the filter Option, you can choose the impact of the node display. By default, the impact is 0 and there is no direction selected. Which mean when you add a node, it will only add this node. If you choose Impact Minimum and direction from, when you add one node, it will also display the direct connected node where the direction of the arrow is from.
+You can choose both direction, if you want to display all the node.
+
+If you choose maximum range, it will display all the nodes that are connected (in the selected direction)
+
+<img src="https://raw.githubusercontent.com/nevakee716/cwNetwork/master/screen/6.png" alt="Drawing" style="width: 95%;"/>
+
+If a link has no specifed direction, it will be considerer by the Impact Manager as the direction of the JSON Object
+
+
+
+
+
+
+
+
+
+
 
 
 
