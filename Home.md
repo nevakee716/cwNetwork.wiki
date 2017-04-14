@@ -1,6 +1,6 @@
-| **Name** | **cwLayoutNetworkt** | **Version** | 2.0 |
-| --- | --- | --- | --- |
-| **Updated by** | Mathias PFAUWADEL |
+| **Name** | **cwLayoutNetworkt** | **Version** | 
+| --- | --- | --- |
+| **Updated by** | Mathias PFAUWADEL | 2.0 |
 
 ## Description 
 Allow you to display objects and their associations in a network. The layout provide the same interaction than diagram, simple click for popOUT and double click to go on the objectPage. This layout can be use on IndexPage of ObjectPage.
