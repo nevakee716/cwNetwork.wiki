@@ -12,7 +12,9 @@
 
 * SearchText Box
 * More Options
+* Right Click on Item for Impact Range
 * Custom Display String Support
+* Add Translations i18n like Data/Common/i18n
 
 
 ## Description 
