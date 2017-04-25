@@ -1,4 +1,4 @@
-| **Name** | **cwLayoutNetworkt** | **Version** | 
+| **Name** | **cwLayoutNetwork** | **Version** | 
 | --- | --- | --- |
 | **Updated by** | Mathias PFAUWADEL | 2.0 |
 
