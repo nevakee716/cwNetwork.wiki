@@ -81,6 +81,8 @@ nodeID:Label of the filter
 For exemple : entite_20022_1066555881:Entity Filter
 (Can be use for application flux See exemples below)
 
+PS : the filter node should always be in first
+
 ## RightClick Action
 
 You can rightClick on a node to display : 
