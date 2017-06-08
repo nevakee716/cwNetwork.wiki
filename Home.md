@@ -68,7 +68,11 @@ You can assign a FontAwesome Icon to a group.(go to this website to find the cod
 
 ### Arrow Direction :
 
-Select the direction of each node. For exemple, processus_niveau_2_20006_883051288,'to'#processus_niveau_2_20005_1079817132,'from'
+This option allows you to set arrows between nodes. The syntax is the following:  
+node_id,'direction'  
+You can use symbol # as a separator to set a list of directions.  
+The direction can be 'to' or 'from'.  
+For exemple, processus_niveau_2_20006_883051288,'to'#processus_niveau_2_20005_1079817132,'from'  
 Use to, if you want the arrow that arrive to this node.
 Use from, if you want the arrow to leave from this node.
 
