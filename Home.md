@@ -70,7 +70,8 @@ Use NameGroup,shape,color,borderColor(optionnal)||NameGroup2,shape2,color2,borde
 
 You can also assign a FontAwesome Icon to a group.(go to this website to find the code http://fontawesome.io/icons/) Use NameGroup,icon,FontAwesomeUnicode,color||NameGroup2,icon,FontAwesomeUnicode2,color2. 
 
-You can mix Icon and shape like that Organisation,icon,f1ad,#f0a30a||
+You can mix Icon and shape like that : 
+Flux,icon,f0ec,#FF8C00||Application,icon,f10a,#4F90C1||Entité,box,#FF8C00,#4F90C1
 
 <img src="https://raw.githubusercontent.com/nevakee716/cwNetwork/master/screen/4.png" alt="Drawing" style="width: 95%;"/>
 
