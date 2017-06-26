@@ -64,7 +64,8 @@ List the groups you want to display when the network is started. Use comma separ
 
 ### Assign Icon or Shape to Group :
 
-You can assign a shape to a group.
+You can assign a shape (ellipse, circle, database, box, diamond, dot, star, triangle, triangleDown, square
+) to a group.
 Use NameGroup,shape,color,borderColor(optionnal)||NameGroup2,shape2,color2,borderColor2(optionnal)
 
 You can also assign a FontAwesome Icon to a group.(go to this website to find the code http://fontawesome.io/icons/) Use NameGroup,icon,FontAwesomeUnicode,color||NameGroup2,icon,FontAwesomeUnicode2,color2. 
