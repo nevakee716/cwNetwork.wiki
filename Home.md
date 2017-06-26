@@ -53,10 +53,10 @@ List the popOut that you want to be used. (ex:scriptname1,popOutName1#scriptname
 
 ### Specific Group List :
 
-Group are the different filter box of the network, by default object are sort in to different group by scriptname (name of the group is the name of the objectype).
+Group are the different filter box of the network, by default object are sort in to different group by ObjectType(name of the group is the name of the objectype).
 If you want objects of a node to be in a different group use this option : NodeID,GroupName#NodeID2,GroupName2#(ex:processus_niveau_3_20004_410243396,Processus Electronique#processus_niveau_3_20004_2025026472,Processus Informatique)
 
-PS : If an object is present twice in the JSON object, one time in a group and one time in another group, it will be display twice in the network.
+PS : If an object is present twice in the JSON object, one time in a group and one time in another group, it will only appear in the first group
 
 ### Group To Select On Start
 
