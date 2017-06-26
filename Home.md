@@ -37,6 +37,7 @@ You can use filter to choose which item to display
 ### On ObjectPage With the Object of the object Page on the network
 
 <img src="https://raw.githubusercontent.com/nevakee716/cwNetwork/master/screen/2.png" alt="Drawing" style="width: 95%;"/>
+
 The network layout should be use alone in a view.
 
 ## Options
