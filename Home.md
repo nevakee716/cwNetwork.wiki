@@ -1,6 +1,6 @@
 | **Name** | **cwLayoutNetwork** | **Version** | 
 | --- | --- | --- |
-| **Updated by** | Mathias PFAUWADEL | 3.5 |
+| **Updated by** | Mathias PFAUWADEL | 3.6 |
 
 
 ## Patch Notes
