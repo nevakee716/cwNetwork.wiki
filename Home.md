@@ -102,7 +102,8 @@ Put the network under the associationNode of the sent flux, then add the node id
 ## Focus On
 
 <img src="https://raw.githubusercontent.com/nevakee716/cwNetwork/master/screen/focusOn.png" alt="Drawing" style="width: 95%;"/>
-The menu allow you to zoom on a object prevent on the network, it will go to his position, zoom on it, and select it.
+
+This menu allow you to zoom on a object prevent on the network, it will go to his position, zoom on it, and select it.
 
 
 ## RightClick Action
