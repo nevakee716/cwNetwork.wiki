@@ -35,7 +35,11 @@ You can use filter to choose which item to display
 
 ## Node setup
 
+### IndexPage
+
 <img src="https://raw.githubusercontent.com/nevakee716/cwNetwork/master/screen/2.jpg" alt="Drawing" style="width: 95%;"/>
+
+### ObjectsPage with Tab
 
 <img src="https://raw.githubusercontent.com/nevakee716/cwNetwork/master/screen/nodeSetup.png" alt="Drawing" style="width: 95%;"/>
 
