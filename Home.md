@@ -95,6 +95,8 @@ PS : the filter node should always be in first
 
 ### Complementary Node :
 
+<img src="https://raw.githubusercontent.com/nevakee716/cwNetwork/master/screen/ComplementaryNode.png" alt="Drawing" style="width: 95%;"/>
+
 If you want to add a side Node, use this option
 For exemple, if you are on the objectPage of an application, you want to display sent and received flux.
 Put the network under the associationNode of the sent flux, then add the node id of the received flux in this option. Use comma as a splitter
