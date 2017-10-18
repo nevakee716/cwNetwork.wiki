@@ -37,6 +37,8 @@ You can use filter to choose which item to display
 
 <img src="https://raw.githubusercontent.com/nevakee716/cwNetwork/master/screen/2.jpg" alt="Drawing" style="width: 95%;"/>
 
+<img src="https://raw.githubusercontent.com/nevakee716/cwNetwork/master/screen/nodeSetup.png" alt="Drawing" style="width: 95%;"/>
+
 ## Options
 
 ### Hidden Nodes : 
