@@ -1,6 +1,6 @@
 | **Name** | **cwLayoutNetwork** | **Version** | 
 | --- | --- | --- |
-| **Updated by** | Mathias PFAUWADEL | 3.7 |
+| **Updated by** | Mathias PFAUWADEL | 3.8 |
 
 
 ## Patch Notes
@@ -19,7 +19,6 @@
 
 ## To be Done
 
-* SearchText Box
 * More Options
 * Add Translations i18n like Data/Common/i18n
 
