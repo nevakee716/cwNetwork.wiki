@@ -5,6 +5,7 @@
 
 ## Patch Notes
 
+* 3.9 : External Association Filter work with zippedEdges
 * 3.8 : Adding 2 buttons to zip and unzip Edge and to disable physics
 * 3.7 : Network is now correctly zoom at start 
 * 3.6 : Adding Focus on (that all you to zoom on a node of the network)
