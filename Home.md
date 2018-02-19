@@ -175,7 +175,7 @@ This will remove all the node that are directly connected to the object
 
 ## Download Button
 
-You can click on the download button <button><i class="fa fa-download" aria-hidden="true"></i></button>, to download a png of the network
+You can click on the download button <i class="fa fa-download" aria-hidden="true"></i>, to download a png of the network
 
 ## Exemple : Application Map
 
