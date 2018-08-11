@@ -163,6 +163,7 @@ Activate the option to remove lonely object. When you click on the button, it wi
 
 You can load network disposition (node position, link selected, cluster, external filter ...)
 Contributor only can save or create a network disposition. 
+
 <img src="https://raw.githubusercontent.com/nevakee716/cwNetwork/master/screen/networkEditionButton.jpg" alt="Drawing" style="width: 95%;"/>
 
 When you create a new network, it will create a new object and associate it with all the node present on the network layout.
