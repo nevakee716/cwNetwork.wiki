@@ -174,10 +174,12 @@ in this object create 2 properties : Configuration (memoText), and Create On Vie
 Create all also an association between CW API NETWORK and Any Objects
 Inside C:\Casewise\Evolve\Site\bin\webDesigner\custom\Marketplace\libs\Network\src\cwLayoutNetwork.js
 Fill theses variable with the scriptname of your model 
+
 <img src="https://raw.githubusercontent.com/nevakee716/cwNetwork/master/screen/networkScriptname.jpg" alt="Drawing" style="width: 95%;"/>
 
 Inside your evolve configuration 
 You need to add to each object this node.
+
 <img src="https://raw.githubusercontent.com/nevakee716/cwNetwork/master/screen/networkEvolveConfig.jpg" alt="Drawing"
 
 ### Edge Color
