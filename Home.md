@@ -1,10 +1,11 @@
 | **Name** | **cwLayoutNetwork** | **Version** | 
 | --- | --- | --- |
-| **Updated by** | Mathias PFAUWADEL | 4.1 |
+| **Updated by** | Mathias PFAUWADEL | 5.0 |
 
 
 ## Patch Notes
 
+* 5.0 : Adding Image, Save, Link Type
 * 4.1 : Can now select multiple element in externalFilter
 * 4.0 : Cluster, Download Image, display association custom display string
 * 3.9 : External Association Filter work with zippedEdges
@@ -49,6 +50,11 @@ You can use filter to choose which item to display
 
 ## Options in the evolve Designer
 
+
+### MultiLines Count : 
+
+Enter the limit number of caracter where you will return line for the label of the node of the network
+
 ### Hidden Nodes : 
 
 Set the ID of the nodes you don't want to appear in the tree, the children will be display instead. (Can be use for application flux See exemples below)
@@ -63,7 +69,7 @@ List the popOut that you want to be used. (ex:scriptname1,popOutName1#scriptname
 Group are the different filter box of the network, by default object are sort in to different group by ObjectType(name of the group is the name of the objectype).
 If you want objects of a node to be in a different group use this option : NodeID,GroupName#NodeID2,GroupName2#(ex:processus_niveau_3_20004_410243396,Processus Electronique#processus_niveau_3_20004_2025026472,Processus Informatique)
 
-PS : If an object is present twice in the JSON object, one time in a group and one time in another group, it will only appear in the first group
+PS : If an object is present twice in the JSON object, one time in a group and one time in another group, it will only appear in the first group. So if you need to have different icon according to category or other, define all your node for them with filter and add a 3rd node after with all the objet without filter.
 
 ### Group To Select On Start
 
@@ -75,7 +81,10 @@ You can assign a shape (ellipse, circle, database, box, diamond, dot, star, tria
 ) to a group.
 Use NameGroup,shape,color,borderColor(optionnal)||NameGroup2,shape2,color2,borderColor2(optionnal)
 
-You can also assign a FontAwesome Icon to a group.(go to this website to find the code https://fontawesome.com/v4.7.0/) Use NameGroup,icon,FontAwesomeUnicode,color||NameGroup2,icon,FontAwesomeUnicode2,color2. 
+You can also assign a FontAwesome Icon to a group.(go to this website to find the code https://fontawesome.com/v4.7.0/) Use NameGroup,icon,FontAwesomeUnicode,color||NameGroup2,icon,FontAwesomeUnicode2,color2.
+
+You can also assign image. (the color is used for the edge color)
+Use NameGroup,image,imageURL,color
 
 You can mix Icon and shape like that : 
 Flux,icon,f0ec,#FF8C00||Application,icon,f10a,#4F90C1||Entité,box,#FF8C00,#4F90C1
@@ -94,7 +103,7 @@ Use from, if you want the arrow to leave from this node.
 If you don't a direction to a node, it will be display without arrow.
 <img src="https://raw.githubusercontent.com/nevakee716/cwNetwork/master/screen/5.png" alt="Drawing" style="width: 95%;"/>
 
-### Filter Node :
+### Filter Association:
 
 Select Evolve Nodes that will be use to filter your nodes. 
 nodeID:Label of the filter
@@ -106,9 +115,10 @@ PS : the filter node should always be in first,
 
 ### Filter Association Behaviour
 
-An association filter can have the give absolute, it mean it will delete all the other, then display the node which have the association. If you put nothing, the filter will add the node that have the association then add hidden to the element which do not have the association.
-For exemple : Entity Filter:absolute
-(Can be use for application flux See exemples below)
+This option will define the way your action(add close node, add connected node..., and also association filter) will work 
+add : this will add the selected node to your network
+highlight : this will highlight the selected node
+absolute : this will only display the selected node
 
 ### Complementary Node :
 
