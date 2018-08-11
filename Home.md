@@ -250,7 +250,11 @@ This will remove the node
 ### Remove Close Nodes
 This will remove all the node that are directly connected to the object
 
-## External Filter Association Button
+### Add All Connected Nodes
+
+this will add all node that are connected directly and indirectly to the selected node
+
+## Behaviour Button
 By clicking, on the button you can change the behaviour of the external association filter : 
 * Absolute : disable all node, then add the node of the external filter
 * Addition : Add the node of the external filter
