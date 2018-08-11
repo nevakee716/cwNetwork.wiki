@@ -128,10 +128,15 @@ If you want to add a side Node, use this option
 For exemple, if you are on the objectPage of an application, you want to display sent and received flux.
 Put the network under the associationNode of the sent flux, then add the node id of the received flux in this option. Use comma as a splitter
 
-### Cluster On
-C:\dev_layout\debug_layout\libs\Network\src\cwLayoutNetwork.parse.js
+### Activate Cluster
+
 Activate the cluster option, that allow you to cluster element according to the group.
-PS : the cluster doesn't duplicate the object, and it try to put the element in the bigger cluster. To move a cluster click on the first element
+PS : the cluster doesn't duplicate the object, and it try to put the element in the bigger cluster. 
+To move a cluster click on the first element
+
+### Hide Cluster Menu
+
+Hide the cluster menu, you can still init the cluster
 
 ### Cluster To Select On Start
 
@@ -142,6 +147,10 @@ List the cluster you want to apply when the network started. The syntax is Head#
 
 Activate the button to unzip edge
 
+### Hide Zip Edge At Start
+
+Hide the button to zip or unzip edge
+
 ### Edge Zip at Start
 
 Zip the edge on start
@@ -149,6 +158,62 @@ Zip the edge on start
 ### Remove Lonely Objects
 
 Activate the option to remove lonely object. When you click on the button, it will delete from the network the node that have no connection.
+
+### Enable Edit
+
+You can load network disposition (node position, link selected, cluster, external filter ...)
+Contributor only can save or create a network disposition. 
+<img src="https://raw.githubusercontent.com/nevakee716/cwNetwork/master/screen/networkEditionButton.jpg" alt="Drawing" style="width: 95%;"/>
+
+When you create a new network, it will create a new object and associate it with all the node present on the network layout.
+
+To use this option you need to have your metamodel ready : 
+Create a new objectType : CW API NETWORK
+in this object create 2 properties : Configuration (memoText), and Create On View (string)
+Create all also an association between CW API NETWORK and Any Objects
+Inside C:\Casewise\Evolve\Site\bin\webDesigner\custom\Marketplace\libs\Network\src\cwLayoutNetwork.js
+Fill theses variable with the scriptname of your model 
+<img src="https://raw.githubusercontent.com/nevakee716/cwNetwork/master/screen/networkScriptname.jpg" alt="Drawing" style="width: 95%;"/>
+
+Inside your evolve configuration 
+You need to add to each object this node.
+<img src="https://raw.githubusercontent.com/nevakee716/cwNetwork/master/screen/networkEvolveConfig.jpg" alt="Drawing"
+
+### Edge Color
+
+You can assign a color to an Edge Type following this structure
+
+````
+{
+	"flux": {
+		"label": "Flux Applicatif",
+		"color": "#CCCC00"
+	},
+	"locationhasblackcoreconnectivity": {
+		"color": "#000000",
+		"label": "Black Connectivity"
+	}
+}
+````
+
+Edge Type is by default the associationTypeScriptname or the objectTypeScriptName(in case of hiddenNode)
+To use association in the EdgeType, you need to add the intersection node, and select the uuid.
+
+<img src="https://raw.githubusercontent.com/nevakee716/cwNetwork/master/screen/edgeIntersectionNode.jpg" alt="Drawing"
+
+
+
+### Edge Type To Select on Start
+
+List the link Type you want to select On Start. Splitter is a comma
+
+### Assign associationNodeId to EdgeType
+
+In the same way, you assign group with Node, you can do that with the EdgeType
+For exemple : 
+emplacement_20196_1480647536,toto#emplacement_20196_148043224,tata
+
+
 
 ## Focus On
 
