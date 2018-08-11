@@ -180,7 +180,7 @@ Fill theses variable with the scriptname of your model
 Inside your evolve configuration 
 You need to add to each object this node.
 
-<img src="https://raw.githubusercontent.com/nevakee716/cwNetwork/master/screen/networkEvolveConfig.jpg" alt="Drawing"
+<img src="https://raw.githubusercontent.com/nevakee716/cwNetwork/master/screen/networkEvolveConfig.jpg" alt="Drawing" style="width: 95%;"/>
 
 ### Edge Color
 
@@ -202,7 +202,7 @@ You can assign a color to an Edge Type following this structure
 Edge Type is by default the associationTypeScriptname or the objectTypeScriptName(in case of hiddenNode)
 To use association in the EdgeType, you need to add the intersection node, and select the uuid.
 
-<img src="https://raw.githubusercontent.com/nevakee716/cwNetwork/master/screen/edgeIntersectionNode.jpg" alt="Drawing"
+<img src="https://raw.githubusercontent.com/nevakee716/cwNetwork/master/screen/edgeIntersectionNode.jpg" alt="Drawing" style="width: 95%;"/>
 
 
 
