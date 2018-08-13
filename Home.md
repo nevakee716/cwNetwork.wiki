@@ -169,9 +169,8 @@ Contributor only can save or create a network disposition.
 When you create a new network, it will create a new object and associate it with all the node present on the network layout.
 
 To use this option you need to have your metamodel ready : 
-Create a new objectType : CW API NETWORK
-in this object create 2 properties : Configuration (memoText), and Create On View (string)
-Create all also an association between CW API NETWORK and Any Objects
+Create a new objectType : CW API NETWORK with 2 properties : Configuration (memoText), and Create On View (string)
+Create also an association between CW API NETWORK and Any Objects
 Inside C:\Casewise\Evolve\Site\bin\webDesigner\custom\Marketplace\libs\Network\src\cwLayoutNetwork.js
 Fill theses variable with the scriptname of your model 
 
