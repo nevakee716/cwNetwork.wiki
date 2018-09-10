@@ -5,6 +5,7 @@
 
 ## Patch Notes
 
+* 5.1 : Traduction Menu
 * 5.0 : Adding Image, Save, Link Type
 * 4.1 : Can now select multiple element in externalFilter
 * 4.0 : Cluster, Download Image, display association custom display string
