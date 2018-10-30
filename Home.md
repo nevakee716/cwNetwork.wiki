@@ -182,7 +182,7 @@ Fill theses variable with the scriptname of your model
 <img src="https://raw.githubusercontent.com/nevakee716/cwNetwork/master/screen/networkScriptname.jpg" alt="Drawing" style="width: 95%;"/>
 
 Inside your evolve configuration 
-You need to add to each object this node.
+You need to put the association to capinetwork to each node
 
 <img src="https://raw.githubusercontent.com/nevakee716/cwNetwork/master/screen/networkEvolveConfig.jpg" alt="Drawing" style="width: 95%;"/>
 
