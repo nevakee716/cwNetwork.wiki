@@ -299,6 +299,7 @@ PS : if you selected an entity, and all the node connected to the entity are not
 <img src="https://raw.githubusercontent.com/nevakee716/cwNetwork/master/screen/ex3Config1.png" alt="Drawing" style="width: 95%;"/>
 <img src="https://raw.githubusercontent.com/nevakee716/cwNetwork/master/screen/ex3Config2.png" alt="Drawing" style="width: 95%;"/>
 
+don't forget to enable this unzip edge, cause label of the edge will be only visible if edge are unzip
 
 
 
