@@ -1,6 +1,6 @@
 | **Name** | **cwLayoutNetwork** | **Version** | 
 | --- | --- | --- |
-| **Updated by** | Mathias PFAUWADEL | 5.0 |
+| **Updated by** | Mathias PFAUWADEL | 6.0 |
 
 
 ## Patch Notes
@@ -167,8 +167,8 @@ Activate the option to remove lonely object. When you click on the button, it wi
 
 ### Enable Edit
 
-You can load network disposition (node position, link selected, cluster, external filter ...)
-Contributor only can save or create a network disposition. 
+You can load capinetwork  (node position, link selected, cluster, external filter ...)
+Contributor only can save or create a capinetwork . 
 
 <img src="https://raw.githubusercontent.com/nevakee716/cwNetwork/master/screen/networkEditionButton.jpg" alt="Drawing" style="width: 95%;"/>
 
@@ -188,6 +188,12 @@ On an Indexpage, you need to add a new capinetwork node with a filter(createOnCW
 (don't forget to use complementary node if needed)
 
 <img src="https://raw.githubusercontent.com/nevakee716/cwNetwork/master/screen/networkEvolveConfig.jpg" alt="Drawing" style="width: 95%;"/>
+
+
+### Load the First Cw Api Network of the list
+
+If you check this option, the network layout will load the first capinetwork of the list
+
 
 ### Edge Color
 
