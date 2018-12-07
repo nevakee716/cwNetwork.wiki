@@ -5,7 +5,7 @@
 
 ## Patch Notes
 
-* 6.1 : Adding Contextual Filter for objectPage
+* 6.1 : Adding Contextual Filter for objectPage 
 * 6.0 : Allow Duplicate item, Changing saving system (not compatible with 5.0 capinetwork)
 * 5.1 : Traduction Menu
 * 5.0 : Adding Image, Save, Link Type
@@ -29,6 +29,9 @@
 * More Options
 * Edition
 
+## Attention 
+
+Since 6.1, you need https://github.com/nevakee716/Utils/wiki to be installed
 
 ## Description 
 Allow you to display objects and their associations in a network. The layout provide the same interaction than diagram, simple click for popOUT and double click to go on the objectPage. This layout can be use on IndexPage of ObjectPage.
