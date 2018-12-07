@@ -1,10 +1,11 @@
 | **Name** | **cwLayoutNetwork** | **Version** | 
 | --- | --- | --- |
-| **Updated by** | Mathias PFAUWADEL | 6.0 |
+| **Updated by** | Mathias PFAUWADEL | 6.1 |
 
 
 ## Patch Notes
 
+* 6.1 : Adding Contextual Filter for objectPage
 * 6.0 : Allow Duplicate item, Changing saving system (not compatible with 5.0 capinetwork)
 * 5.1 : Traduction Menu
 * 5.0 : Adding Image, Save, Link Type
@@ -125,6 +126,12 @@ This option will define the way your action(add close node, add connected node..
 add : this will add the selected node to your network
 highlight : this will highlight the selected node
 absolute : this will only display the selected node
+
+### Contextual Node ID :
+
+If you want object to be associated to your objectPage object, use this option like that : 
+<img src="https://raw.githubusercontent.com/nevakee716/cwNetwork/master/screen/Contextual.png" alt="Drawing" style="width: 95%;"/>
+Here in the node Emet Flux Admin, only the flow that are associated to my applications of my objects page will be display, others will be deleted
 
 ### Complementary Node :
 
