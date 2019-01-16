@@ -1,10 +1,12 @@
 | **Name** | **cwLayoutNetwork** | **Version** | 
 | --- | --- | --- |
-| **Updated by** | Mathias PFAUWADEL | 6.2 |
+| **Updated by** | Mathias PFAUWADEL | 7.0 |
 
+7.0 will be released at the end of the month
 
 ## Patch Notes
 
+* 7.0 : Support Diagram Item and Export Mode
 * 6.2 : Can save to png very big network
 * 6.1 : Adding Contextual Filter for objectPage 
 * 6.0 : Allow Duplicate item, Changing saving system (not compatible with 5.0 capinetwork)
@@ -28,7 +30,6 @@
 ## To be Done
 
 * More Options
-* Edition
 
 ## Attention 
 
@@ -94,6 +95,9 @@ You can also assign a FontAwesome Icon to a group.(go to this website to find th
 
 You can also assign image. (the color is used for the edge color)
 Use NameGroup,image,imageURL,color
+
+You can also assign diagram shape :
+Use NameGroup,diagram,templateDiagramID,color (the color is used for the edge)
 
 You can mix Icon and shape like that : 
 Flux,icon,f0ec,#FF8C00||Application,icon,f10a,#4F90C1||Entité,box,#FF8C00,#4F90C1
