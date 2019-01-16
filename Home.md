@@ -96,11 +96,12 @@ You can also assign a FontAwesome Icon to a group.(go to this website to find th
 You can also assign image. (the color is used for the edge color)
 Use NameGroup,image,imageURL,color
 
-You can also assign diagram shape :
-Use NameGroup,diagram,templateDiagramID,color (the color is used for the edge)
-
 You can mix Icon and shape like that : 
 Flux,icon,f0ec,#FF8C00||Application,icon,f10a,#4F90C1||Entité,box,#FF8C00,#4F90C1
+
+You can also assign diagram shape :
+Use NameGroup,diagram,templateDiagramID,color (the color is used for the edge)
+Be carefull with diagram(some region may not be supported) and you need to check the property and association (see below Expert mode)
 
 <img src="https://raw.githubusercontent.com/nevakee716/cwNetwork/master/screen/4.png" alt="Drawing" style="width: 95%;"/>
 
