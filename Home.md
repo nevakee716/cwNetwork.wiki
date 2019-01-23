@@ -253,8 +253,6 @@ To use association in the EdgeType, you need to add the intersection node, and s
 
 <img src="https://raw.githubusercontent.com/nevakee716/cwNetwork/master/screen/edgeIntersectionNode.jpg" alt="Drawing" style="width: 95%;"/>
 
-
-
 ### Edge Type To Select on Start
 
 List the link Type you want to select On Start. Splitter is a comma
@@ -316,8 +314,44 @@ You can click on the download button <i class="fa fa-download" aria-hidden="true
 (on huge network, it work only with edge)
 
 ## Expert Mode
+If you use the expert mode, you need to create a evolve index page, which contains all the diagram template
+z_diagram_template
+<img src="https://raw.githubusercontent.com/nevakee716/cwNetwork/master/screen/zTemplate.png" alt="Drawing" style="width: 95%;"/>
 
 Click on the button to activate the expert mode
+<img src="https://raw.githubusercontent.com/nevakee716/cwNetwork/master/screen/expert1.png" alt="Drawing" style="width: 95%;"/>
+
+The Expert mode contains 3 tabs
+
+### Physics 
+
+This tabs allow to play with the physics of the network
+Once you find a physics that you like, click on the physics configuration button, this will copy the json string config inside your clipboard, you can now paste it inside evolve configuration.
+
+You can find details about the option here 
+http://visjs.org/docs/network/physics.html
+
+### Groups
+
+<img src="https://raw.githubusercontent.com/nevakee716/cwNetwork/master/screen/expert2.png" alt="Drawing" style="width: 95%;"/>
+
+On this tabs, you can manage your groups styles and directly see the result in your diagram.
+
+If you select diagram, you can choose your template and on the menu Information Missing on Evolve Configuration for Diagram Region, you will see all the data that are missing from your evolve configuration.
+In the screen, you can see that on the node application_20006_47375863, we need to select the property <<Contient des informations personnelles>> in order to have the diagram region fully functionnal.
+
+Once you configure your group style, click on icon group button to copy the configuration string inside the clipboard, then paste it inside your evolve designer layout network configuration inside Assign Icon to Group
+
+You can also check the group that will be selected on start using the checkbox. Once done, click on the button group Active at start to copy the configuration string inside the clipboard then paste it inside evolve
+
+### Nodes Configuration
+
+<img src="https://raw.githubusercontent.com/nevakee716/cwNetwork/master/screen/expert3.png" alt="Drawing" style="width: 95%;"/>
+
+On this tabs, you can play on with the option hidden nodes, complementary nodes, filter association and Arrow Direction
+Once done, click on the button group Active at start to copy the configuration string inside the clipboard then paste it inside evolve.
+
+PS : After changing option inside this tabs, the focus search might stop working, reload your page to correct the issue
 
 
 
