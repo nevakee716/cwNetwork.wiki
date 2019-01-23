@@ -348,11 +348,12 @@ You can also check the group that will be selected on start using the checkbox. 
 
 <img src="https://raw.githubusercontent.com/nevakee716/cwNetwork/master/screen/expert3.png" alt="Drawing" style="width: 95%;"/>
 
-On this tabs, you can play on with the option hidden nodes, complementary nodes, filter association and Arrow Direction
+On this tabs, you can play on with the option hidden nodes, complementary nodes, filter association and Arrow Direction.
+On the top area you can see a reproduction of your evolve node, select a node and configure the option.
+
 Once done, click on the button group Active at start to copy the configuration string inside the clipboard then paste it inside evolve.
 
 PS : After changing option inside this tabs, the focus search might stop working, reload your page to correct the issue
-
 
 
 ## Exemple : Application Map
